@@ -1,0 +1,13 @@
+// Incredibox Custom Loop Player Logic
+const mjBeat = new Audio('mj_billie_jean_beat.mp3');
+const mjVocal = new Audio('mj_hee_hee.mp3');
+
+// Jab aap kisi character par icon drop karte hain
+function playCustomSound(characterType) {
+    if (characterType === 'beatBoxer') {
+        mjBeat.loop = true;
+        mjBeat.play(); // Background mein beat loop hoti rahegi
+    } else if (characterType === 'vocalist') {
+        mjVocal.play(); // MJ ki signature voice play hogi
+    }
+}
